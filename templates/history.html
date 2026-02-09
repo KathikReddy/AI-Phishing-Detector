@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Scan History</title>
+<style>
+body{background:#0b132b;color:white;font-family:Arial;text-align:center;}
+table{margin:auto;border-collapse:collapse;width:90%;}
+th,td{border:1px solid white;padding:10px;}
+th{background:#1c2541;}
+</style>
+</head>
+
+<body>
+
+<h1>🔎 Scan History Dashboard</h1>
+
+<table>
+<tr>
+<th>ID</th>
+<th>URL</th>
+<th>Result</th>
+<th>Confidence</th>
+<th>Risk Score</th>
+<th>Risk Level</th>
+<th>Time</th>
+</tr>
+
+{% for row in rows %}
+<tr>
+<td>{{ row[0] }}</td>
+<td>{{ row[1] }}</td>
+<td>{{ row[2] }}</td>
+<td>{{ row[3] }}</td>
+<td>{{ row[4] }}</td>
+<td>{{ row[5] }}</td>
+<td>{{ row[6] }}</td>
+</tr>
+{% endfor %}
+</table>
+
+<br>
+<a href="/"><button>Back</button></a>
+
+</body>
+</html>

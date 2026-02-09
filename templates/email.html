@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Email Phishing Analyzer</title>
+
+<style>
+body{
+    background:#0b132b;
+    color:white;
+    font-family:Arial;
+    text-align:center;
+    padding-top:60px;
+}
+textarea{
+    width:70%;
+    height:200px;
+    padding:15px;
+    font-size:15px;
+}
+button{
+    padding:12px 25px;
+    background:#00d4ff;
+    border:none;
+    border-radius:8px;
+    margin-top:15px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>📧 Email Phishing Analyzer</h1>
+
+<form method="POST">
+<textarea name="message" placeholder="Paste suspicious email here..." required></textarea>
+<br>
+<button type="submit">Analyze Email</button>
+</form>
+
+{% if result %}
+<h2>{{ result }}</h2>
+<h2>{{ risk }}</h2>
+{% endif %}
+
+<br>
+<a href="/"><button>Back to URL Scanner</button></a>
+
+</body>
+</html>
