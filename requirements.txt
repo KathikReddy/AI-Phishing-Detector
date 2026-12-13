@@ -2,3 +2,8 @@ flask
 pandas
 scikit-learn
 gunicorn
+python-whois
+reportlab
+requests
+beautifulsoup4
+nltk
